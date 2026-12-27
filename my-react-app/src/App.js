@@ -159,18 +159,18 @@ function App()
 
  <div className = 'bio-section'>
 
-    <div ref={addToRefs} className="fade-left" style={{transitionDelay: '0.2s', width: '40%'}}>
-        <img src={pp} alt='pp' style={{width: '90%', height: 'auto', display: 'block' }}/>
+    <div ref={addToRefs} className="fade-left bio-image-box" style={{transitionDelay: '0.2s'}}>
+        <img src={pp} alt='pp' className='bio-img'/>
       </div>
 
 
-    <div style ={{transitionDelay: '0.2s', display: 'flex', flexDirection: 'column', flex:'1', width:'60%'}}>
-    <div ref={addToRefs} className="fade-up" style={{transitionDelay: '0.4s', paddingBottom: '0px', marginTop: '10%'}}>
-            <h1 style={{fontSize: '2.5rem',marginBottom: '0px', textAlign: 'left'}}>With over 6 years of experience, Kaitlyn turns vision into reality. </h1>
+    <div className = 'bio-content' style ={{transitionDelay: '0.2s'}}>
+    <div ref={addToRefs} className="fade-up bio-heading-box" style={{transitionDelay: '0.4s'}}>
+            <h1>With over 6 years of experience, Kaitlyn turns vision into reality. </h1>
           </div>
 
-    <div ref={addToRefs} className="fade-up" style={{transitionDelay: '0.5s', paddingBottom: '0px', marginBottom: '10%', marginRight: '8%'}}>
-            <p style={{fontSize: '1rem',textAlign: 'left'}}>Serving clients in three provinces across Canada, Kaitlyn has served a diverse
+    <div ref={addToRefs} className="fade-up bio-text-box" style={{transitionDelay: '0.5s'}}>
+            <p>Serving clients in three provinces across Canada, Kaitlyn has served a diverse
 range of clients in the municipal, housing, public and
 private sectors. She is a dynamic designer and creative
 thinker who specializes in turning complex ideas into
@@ -192,13 +192,13 @@ accessibility. </p>
 
 {/* SKILLS SECTION */}
 
-    <div class = 'skills-section' style={{backgroundImage: `url(${bgGraphic})`}}>
+    <div className = 'skills-section' style={{backgroundImage: `url(${bgGraphic})`}}>
 
-      <div style={{paddingBottom: '0px', marginBottom: '0%', alignItems: 'left', width:'30%',marginRight: '40%'}}>
-            <h2 ref={addToRefs} className = "fade-up" style ={{fontSize: '3rem', color: 'white', margin: '0'}}>Skills</h2>
+      <div className = 'skills-text-box'>
+            <h2 ref={addToRefs} className = "fade-up skills-title">Skills</h2>
             
-            <p ref={addToRefs} className = "fade-up" style={{transitionDelay: '0.2s',fontSize: '1rem',textAlign: 'left',color: 'white'}}>
-              Technically versatile, 
+            <p ref={addToRefs} className = "fade-up skills-desc" style={{transitionDelay: '0.2s'}}>
+              Technically versati, 
               Kaitlyn is highly proficient in the Adobe Creative Suite for layout, vector graphics, and print-ready production. 
               She is also experienced in Canva, PowerPoint, and the broader Microsoft Office suite, 
               allowing her to easily adapt deliverables into accessible, editable templates 
@@ -373,13 +373,13 @@ accessibility. </p>
 
 {/* BRANDING SECTION */}
 
-     <div className='parent-container' style={{backgroundColor: '#2b2e27'}}>
+     <div className='branding-wrapper'>
 
       <div ref={addToRefs} className='branding-section' >
 
-          <div ref={addToRefs} className="fade-up" style={{transitionDelay: '0.5s'}}>
-            <h2 ref={targetRefBranding} style={{fontSize: '3rem', textAlign: 'left', margin: '0', color:'white'}}>Branding</h2>
-            <p style={{textAlign: 'left', color: 'white'}}>Kaitlyn delivers end-to-end visual identity and branding work, guiding projects 
+          <div ref={addToRefs} className="fade-up branding-text-box" style={{transitionDelay: '0.5s'}}>
+            <h2 ref={targetRefBranding} >Branding</h2>
+            <p>Kaitlyn delivers end-to-end visual identity and branding work, guiding projects 
               from initial stakeholder consultations and concepts 
               through to polished logos, brand guidelines, 
               and practical collateral built for real-world rollout.</p>
@@ -388,8 +388,8 @@ accessibility. </p>
           </div>
       </div>
 
-      <div ref={addToRefs} className="fade-left" style={{transitionDelay: '1s',marginTop: '7%'}}>
-        <img src={present} alt='Brand Presentation' style={{width: '500px', height: 'auto', objectFit: 'cover', display: 'block', borderRadius: '12px', }}/>
+      <div ref={addToRefs} className="fade-left branding-img-box" style={{transitionDelay: '1s'}}>
+        <img src={present} alt='Brand Presentation' className='branding-img'/>
       </div>
 
      </div>
@@ -399,13 +399,13 @@ accessibility. </p>
 
      
 
-     <div className='parent-container' style={{backgroundColor:'#f4f4f3', display:'flex', flexDirection: 'row', marginBottom: '0%', paddingTop:'5%'}}>
+     <div className='parent-container showcase-section'>
 
-      <div style={{display:'flex', flexWrap: 'wrap', marginLeft: '15%'}}>
+      <div className='showcase-gallery'>
 
-       <div ref={addToRefs} className="fade-up" style={{transitionDelay: '0.2s', width: '100%', flex:'1', alignContent: 'centre'}}>
+       <div ref={addToRefs} className="fade-up showcase-logo-box" style={{transitionDelay: '0.2s'}}>
             
-            <img src={roma} alt='roma logo' style={{width: '275px',marginLeft: '20%', marginTop: '5%', marginBottom: '6%', position:'relative', padding: '5px', }}/>
+            <img src={roma} alt='roma logo' className = 'showcase-logo'/>
             
         </div>
 
@@ -414,15 +414,15 @@ accessibility. </p>
      
 
 
-       <div ref={addToRefs} className="fade-up" style={{transitionDelay: '0.3s', width: '100%', flexBasis: '100%'}}>
+       <div ref={addToRefs} className="fade-up showcase-row" style={{transitionDelay: '0.3s'}}>
             
-            <img src={romaBanner} alt='roma logo' style={{width: '225px', height: '188px', objectFit: 'cover',objectPostion: 'center 85%',position:'relative', padding: '5px', borderRadius: '12px',filter: 'drop-shadow(0px 5px 5px -1px rgba(0,0,0,0.3))' }}/>
-            <img src={romaVest} alt='roma logo' style={{width: '225px', height: '188px', objectFit: 'cover',position:'relative', padding: '5px', borderRadius:'12px',filter: 'drop-shadow(0px 5px 5px -1px rgba(0,0,0,0.3))'}}/>
+            <img src={romaBanner} alt='roma banner' className = 'showcase-half-img'/>
+            <img src={romaVest} alt='roma logo' className = 'showcase-half-img'/>
         </div>
 
 
-       <div ref={addToRefs} className="fade-up" style={{transitionDelay: '0.4s', width: '100%', flexBasis: '100%', paddingBottom: '20%'}}>
-            <img src={romaStage} alt='roma logo' style={{width: '450px', height: '188px', objectFit: 'cover',position:'relative', padding: '5px', borderRadius: '12px', filter: 'drop-shadow(0px 5px 5px -1px rgba(0,0,0,0.3))'}}/>
+       <div ref={addToRefs} className="fade-up showcase-row">
+            <img src={romaStage} alt='roma logo' className='showcase-full-img'/>
       </div>
 
 
@@ -430,7 +430,7 @@ accessibility. </p>
 
 
 
-        <div ref={addToRefs} className="fade-up" style={{transitionDelay: '0',marginLeft: '2%', marginRight: '20%', marginTop: '13%',backgroundColor:'#f4f4f3'}}>
+        <div ref={addToRefs} className="fade-up showcase-text">
             <p>Kaitlyn led the rebranding of the Rural Ontario
 Municipal Association in 2025. She presented
 and consulted with Board members, designed
@@ -441,30 +441,32 @@ creative assets for their annual conference where
 the new logo was unveiled in 2026.</p>
       </div>
 
+
+      
+
     </div>
 
 
 {/* CSA SECTION */}
 
+    <div className="showcase-wrapper">
 
-    <div className='parent-container' style={{backgroundColor:'#f4f4f3', flexBasis: '100%'}}>
+      <hr ref={addToRefs} className="fade-up showcase-divider" style={{ transitionDelay: '0.2s' }} />
+    
+    
+    <div className='showcase-section'>
 
-      <div ref={addToRefs} className="fade-up" style={{transitionDelay: '0.2s', width: '100%'}}>
-            <hr style={{width:'75%'}}></hr>
-      </div>
-    </div>
-
-     <div style={{backgroundColor:'#f4f4f3', paddingLeft: '20%'}}>
+     <div className = 'showcase-gallery'>
             
-            <img src={csa} alt='CSA logo' ref={addToRefs} className='fade-up' style={{transitionDelay: '0.2s',width: '400px', position:'relative', padding: '0px', }}/>
+            <img src={csa} alt='CSA logo showcase-logo' ref={addToRefs} className='fade-up' style={{transitionDelay: '0.2s',width: '400px', position:'relative', padding: '0px', }}/>
             
-        </div>
+        
         
 
-    <div className='parent-container' style={{backgroundColor:'#f4f4f3', display:'flex', flexDirection: 'row'}}>
+    {/* <div className='parent-container' style={{backgroundColor:'#f4f4f3', display:'flex', flexDirection: 'row'}}> */}
      
 
-      <div style={{display:'flex', marginLeft: '15%', marginRight: '0%', flexDirection: 'row', alignItems: 'flex-start'}}>
+      <div className='showcase-collage'>
 
        
 
@@ -473,17 +475,21 @@ the new logo was unveiled in 2026.</p>
      
 
 
-       <div ref={addToRefs} className="fade-up" style={{transitionDelay: '0.3s', marginBottom: '0%', marginRight: '0%'}}>
+       <div ref={addToRefs} className="fade-up showcase-col" style={{transitionDelay: '0.3s'}}>
             
-            <img src={csaBannerGreen} alt='csaBannerGreen' style={{width: '225px', height: '376px', objectFit: 'cover',position:'relative', padding: '5px', borderRadius: '12px',filter: 'drop-shadow(0px 5px 5px -1px rgba(0,0,0,0.3))' }}/>
+            <img src={csaBannerGreen} alt='csaBannerGreen' className='showcase-tall-img'/>
      
         </div>
 
-        <div ref={addToRefs} className="fade-up" style={{transitionDelay: '0.4s', paddingBottom: '20%', marginLeft: '0%', marginRight: '0%',}}>
-            <img src={csaBanner} alt='csaBanner' style={{width: '225px', height: '188px', objectFit: 'cover',position:'relative', padding: '5px', borderRadius: '12px', filter: 'drop-shadow(0px 5px 5px -1px rgba(0,0,0,0.3))'}}/>
-            <img src={csaTable} alt='csaTable' style={{width: '225px', height: '188px', objectFit: 'cover',position:'relative', padding: '5px', borderRadius:'12px',filter: 'drop-shadow(0px 5px 5px -1px rgba(0,0,0,0.3))', flex: '1'}}/>
+        <div ref={addToRefs} className="fade-up showcase-col" style={{transitionDelay: '0.4s'}}>
+            <img src={csaBanner} alt='csaBanner' className='showcase-stacked-img' />
+            <img src={csaTable} alt='csaTable' className='showcase-stacked-img'/>
         </div>
 
+
+    
+
+      </div>
 
       </div>
 
@@ -491,7 +497,7 @@ the new logo was unveiled in 2026.</p>
 
      
 
-        <div ref={addToRefs} className="fade-up" style={{transitionDelay: '0.2s',marginLeft: '2%', marginRight: '20%', marginTop: '0%',backgroundColor:'#f4f4f3'}}>
+        <div ref={addToRefs} className="fade-up showcase-text">
             <p>In 2025, Kaitlyn led a focused brand refresh 
               for the Community Schools Alliance. 
               Working within a streamlined scope, 
@@ -502,6 +508,10 @@ the new logo was unveiled in 2026.</p>
       </div>
       
 
+
+    </div>
+
+    
 
     </div>
 

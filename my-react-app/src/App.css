@@ -191,7 +191,8 @@ body {
 }
 
 .section {
-  display: 500px;
+  display: flex;
+  width: 500px;
   justify-content: left;
   gap: 15px;
 }
@@ -219,18 +220,18 @@ body {
 .video-container {
   position: relative; 
   width: 100%;
-  min-height: 85vh;
-  max-height: 100vh;      
+  height: 85vh;
+  height: 85svh;
+  max-height: 100svh;      
   overflow: hidden;
   
 }
 
 .video-container video {
-  position: relative;
-  top: 0;
-  left: 0;
+  position: absolute;
+  inset: 0;
   width: 100%;
-  height: auto;
+  height: 100%;
   object-fit: cover;
   z-index: 0;
   display: block;
@@ -298,6 +299,27 @@ body {
   background-repeat:no-repeat;
 }
 
+.skills-text-box {
+  width: 30%;
+  min-width: 280px;
+  margin-right: 40%;
+  text-align: left;
+  color: white;
+}
+
+.skills-title {
+  font-size: clamp(2rem, 4vw, 3rem); /* Scales smoothly from mobile to desktop */
+  color: white;
+  margin: 0 0 8px 0;
+  padding-bottom: 0;
+}
+
+.skills-desc {
+  font-size: 1rem;
+  color: white;
+  margin: 0;
+}
+
 .bar-container {
   display: flex; 
   flex-direction: row;
@@ -332,6 +354,7 @@ body {
 }
 
 .inner-bar-container{
+  position: realtive;
    margin: 2%;
    flex:1 1 0%;
    transition-delay: 1s;
@@ -376,7 +399,7 @@ body {
   justify-content: center;
   align-items: center;
   width: 90%;
-  max-width: 70%;
+  max-width: 1000px;
   gap: 24px; 
  
 }
@@ -385,20 +408,32 @@ body {
 .video-box{
   position: relative; 
   flex: 1;
-  aspect-ratio: 16 / 9; 
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  text-align: left;
   
 
  
 } 
 .video-box iframe {
- top: 0;
- left: 0;
+ aspect-ratio: 16/9;
   border: none;     
   outline: none;      
   display: block;  
-  width: 80%;
-  height: 80%;
+  width: 100%;
+  height: auto;
   
+}
+
+.video-box h3 {
+  margin-top: 10px;
+  margin-bottom: 2px;
+}
+
+.video-box p {
+  margin-top: 0;
+  margin-bottom: 20px;
 }
 
 
@@ -423,7 +458,51 @@ body {
   padding: 0;
   margin: 0 auto;
   padding: 60px 0;
+  gap: 32px;
 }
+
+.bio-image-box {
+  width: 40%;
+  display: flex;
+  justify-content: center;
+}
+
+.bio-img {
+  width: 90%;
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+.bio-content {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  width: 60%;
+  text-align: left;
+}
+
+.bio-heading-box {
+  margin-top: 10%;
+  padding-bottom: 0;
+}
+
+.bio-heading-box h1 {
+  font-size: clamp(1.75rem, 3.5vw, 2.5rem);
+  margin-bottom: 12px;
+  text-align: left;
+}
+
+.bio-text-box {
+  margin-bottom: 10%;
+  margin-right: 8%;
+}
+
+.bio-text-box p {
+  font-size: 1rem;
+  text-align: left;
+}
+
 
 .branding-section{
   padding-right: 2%;
@@ -449,7 +528,7 @@ body {
   justify-content: center;
   gap: 48px;
   width: 100%;
-  background-color:'#e8e8e7';
+  background-color:#e8e8e7;
   min-height: 700px;
   height:auto;
   padding: 80px 5%;
@@ -479,8 +558,9 @@ body {
 
 .reports-text-box {
   width: 35%;
-  min-width: 260px;        
-  max-width: 400px;
+  min-width: 260px;
+  width: 100%;        
+  max-width: 500px;
   padding: 36px;
   border-radius: 12px;
   display: flex;
@@ -499,4 +579,360 @@ body {
 .reports-text-inner h1 {
   font-size: 32px;
   margin-top: 0;
+}
+
+
+.showcase-section {
+  background-color: #f4f4f3;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 5% 8%;
+  gap: 32px;
+}
+
+.showcase-gallery {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 450px;
+  max-width: 100%;
+}
+
+.showcase-logo-box {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin: 5% 0 6%;
+}
+
+.showcase-logo {
+  width: 275px;
+  max-width: 100%;
+  height: auto;
+  padding: 5px;
+}
+
+.showcase-row {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  width: 100%;
+  margin-bottom: 10px;
+}
+
+.showcase-half-img {
+  width: calc(50% - 5px);
+  height: 188px;
+  object-fit: cover;
+  border-radius: 12px;
+  box-shadow: 0 5px 5px -1px rgba(0, 0, 0, 0.3);
+}
+
+.showcase-full-img {
+  width: 100%;
+  height: 188px;
+  object-fit: cover;
+  border-radius: 12px;
+  box-shadow: 0 5px 5px -1px rgba(0, 0, 0, 0.3);
+}
+
+.showcase-text {
+  max-width: 400px;
+  margin-top: 10%;
+  text-align: left;
+}
+
+.showcase-collage {
+  display: flex;
+  flex-direction: row;
+  align-items: stretch;
+  gap: 10px;
+  width: 100%;
+}
+
+.showcase-col {
+  flex: 1;
+  min-width: 0; /* Prevents flex items from overflowing on small screens */
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.showcase-tall-img {
+  width: 100%;
+  height: 386px; /* 188px + 188px + 10px gap */
+  object-fit: cover;
+  border-radius: 12px;
+  box-shadow: 0 5px 5px -1px rgba(0, 0, 0, 0.3);
+  display: block;
+}
+
+.showcase-stacked-img {
+  width: 100%;
+  height: 188px;
+  object-fit: cover;
+  border-radius: 12px;
+  box-shadow: 0 5px 5px -1px rgba(0, 0, 0, 0.3);
+  display: block;
+}
+
+.showcase-wrapper {
+  background-color: #f4f4f3;
+  width: 100%;
+  padding-top: 32px;
+}
+
+.showcase-divider {
+  display: block;
+  width: 75%;
+  max-width: 1100px;
+  margin: 0 auto;
+  border: none;
+  border-top: 1px solid #ccc;
+}
+
+/* Desktop layout */
+.branding-wrapper {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: flex-start;
+  width: 100%;
+  padding: 60px 5%;
+  gap: 32px;
+  background-color: #2b2e27;
+  
+}
+
+.branding-section {
+  width: 25%;
+  min-width: 280px;
+  min-height: 600px;
+  height: auto;
+  padding: 40px 32px;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+  
+}
+
+.branding-text-box {
+  width: 100%;
+  text-align: left;
+  color: white;
+  
+}
+
+.branding-text-box h2 {
+  font-size: clamp(2.25rem, 4vw, 3rem);
+  text-align: left;
+  margin: 0 0 12px 0;
+  padding-bottom: 0;
+  color: white;
+}
+
+.branding-text-box p {
+  text-align: left;
+  color: white;
+  margin: 0;
+}
+
+.branding-img-box {
+  margin-top: 2%;
+  max-width: 100%;
+}
+
+.branding-img {
+  width: 500px;
+  max-width: 100%;
+  height: auto;
+  object-fit: cover;
+  display: block;
+  border-radius: 12px;
+}
+
+
+
+
+@media (max-width: 768px) {
+  /* 1. Stack side-by-side sections vertically */
+  .bio-section,
+  .reports-section,
+  .videos-box,
+  .parent-container {
+    flex-direction: column;
+    align-items: center;
+    padding: 40px 20px;
+    gap: 24px;
+    min-height: auto;
+  }
+
+  .parent-container > * {
+    width: 100% !important;
+    max-width: 100% !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+  }
+
+  .bio-image-box,
+  .bio-content {
+    width: 100%;
+    max-width: 500px;
+  }
+
+  .bio-img {
+    width: 100%;
+    max-width: 320px; /* Keeps portrait nicely sized on phones */
+  }
+
+  .bio-heading-box {
+    margin-top: 0;
+  }
+
+  .bio-text-box {
+    margin-bottom: 0;
+    margin-right: 0;
+  }
+
+  /* 2. Make narrow desktop columns full-width on phones */
+
+  .reports-text-box,
+  .videos-box {
+    width: 100%;
+    max-width: 500px;
+    min-height: auto;
+    padding: 24px 16px;
+  }
+
+  /* 3. Fix the 3-column reports grid (3 x 150px = 482px, which overflows phones) */
+  .reports-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+    width: 100%;
+  }
+
+  .report-card img {
+    width: 100%;
+  }
+
+  /* 4. Fix skill bars so they don't squish into 8vw slivers */
+  .skills-section {
+    height: auto;
+    padding: 48px 20px;
+  }
+
+  
+
+  .bar-container {
+    flex-direction: column;
+    width: 100%;
+    max-width: 320px;
+    height: auto;
+    margin-left: 0;
+    gap: 28px;
+  }
+
+  .bar-bg,
+  .bar-colour {
+    width: 100%;
+    max-width: 320px;
+    height: 14px;
+  }
+
+  .bar-label {
+    padding-top: 22px;
+  }
+
+  /* 5. Make embedded video iframes fill their mobile box */
+  .video-box {
+    width: 100%;
+  }
+
+  .video-box iframe {
+    width: 100%;
+    height: 100%;
+  }
+
+  .showcase-section {
+    flex-direction: column;
+    align-items: center;
+    padding: 40px 20px;
+    gap: 24px;
+  }
+
+  .showcase-gallery,
+  .showcase-row {
+    width: 100%;
+    max-width: 500px;
+  }
+
+  .showcase-logo {
+    width: 200px;
+  }
+
+  .showcase-half-img,
+  .showcase-full-img {
+    height: 150px;
+    width: 100%;
+    max-width:500px;
+  }
+
+  .showcase-text {
+    width: 100%;
+    max-width: 500px;
+    margin-top: 0;
+  }
+
+  .showcase-text p {
+    width: 100%;
+    max-width: 500px;
+    margin-top: 0;
+  }
+
+   .showcase-tall-img {
+    height: 310px; /* 150px + 150px + 10px gap */
+  }
+
+  .showcase-stacked-img {
+    height: 150px;
+  }
+
+  .skills-text-box {
+    width: 100%;
+    max-width: 500px; /* Matches the mobile .bar-container width */
+    min-width: 0;
+    margin-right: 0;
+    margin-bottom: 24px;
+  }
+  .bar-container {
+    flex-direction: column !important;
+    align-items: stretch !important;
+    width: 100% !important;
+    max-width: 320px !important;
+    height: auto !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+    margin-bottom: 20px !important;
+    gap: 20px !important;
+  }
+
+  .branding-wrapper {
+    flex-direction: column;
+    align-items: center;
+    padding: 40px 24px;
+    gap: 24px;
+  }
+
+  .branding-section {
+    width: 100%;
+    max-width: 500px;
+    min-width: 0;
+    min-height: auto;
+    padding: 40px 32px; /* Generous side margins inside the dark card */
+  }
+  
 }
